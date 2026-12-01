@@ -1,0 +1,15 @@
+is_enabled: true
+debug: false
+infinite_battery: true
+custom_channels_enabled: true
+reset_channels_each_round: true
+default_channel: 1
+channel_range: 10000
+ci_channel_enabled: true
+ci_channel_requires_chaos_role: false
+ci_channel_name: Chaos Insurgency Channel
+channels:
+- Security Channel
+- Security Channel
+- Staff Channel
+- Admin Channel

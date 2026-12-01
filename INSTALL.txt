@@ -1,0 +1,9 @@
+N-RADIO INSTALL
+
+1. Put N-Radio.dll in %AppData%\EXILED\Plugins
+2. Restart the SCP:SL server
+
+Use the radio's normal preset selector to change channels.
+Use .channel list to view the mapping.
+Chaos roles automatically use the CI channel. Use .ciradio to toggle normal channels.
+Edit the EXILED config to rename or reorder the four channels and change the shared range.
