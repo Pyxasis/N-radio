@@ -68,4 +68,4 @@ channels:
 
 ## License
 
-Released under [The Unlicense](UNLICENSE).
+Released under [The Unlicense](LICENSE).
